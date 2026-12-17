@@ -1,13 +1,23 @@
 {
-  "background_color": "#ffffff",
-  "dir": "ltr",
-  "display": "standalone",
-  "name": "medtrack-app-blue.vercel",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "medtrack-app-blue.vercel",
+  "name": "MedTrack Companion",
+  "short_name": "MedTrack",
   "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "ltr",
+  "background_color": "#ffffff",
   "theme_color": "#ffffff",
-  "id": "com.rajj4.medtrackcompanion",
-  "description": "Your caring health partner"
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
